@@ -1,6 +1,6 @@
 # School
 
-A starter project for a primary or secondary school. Six lanes covering curriculum, students, parents, admin, facilities, pastoral care.
+A starter Hive for a primary or secondary school. Six lanes covering curriculum, students, parents, admin, facilities, pastoral care.
 
 ## What's in this template
 
