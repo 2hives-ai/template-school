@@ -1,0 +1,14 @@
+slug: school
+name: School
+description: "Primary or secondary school — curriculum, students, parents, admin, facilities, pastoral care."
+category: education
+recommended_agents:
+  - curriculum
+  - student-services
+  - parent-engagement
+  - administration
+  - facilities
+  - pastoral-care
+icon: graduation-cap
+order: 70
+jurisdiction_note: "Defaults to AU (ACARA, state regulator). Adjust per jurisdiction."
